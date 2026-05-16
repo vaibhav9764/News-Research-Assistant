@@ -1,6 +1,6 @@
-# 📰 News Research Tool
+# AI-Powered News Research Assistant
 
-A Streamlit AI news tool that processes URLs using LangChain and OpenAI embeddings, stores them in FAISS, and answers questions using an LLM with sources.
+An AI-powered Streamlit app that processes news URLs using LangChain and OpenAI embeddings, stores them in FAISS, and answers questions with an LLM and sources.
 
 ---
 
@@ -25,3 +25,6 @@ A Streamlit AI news tool that processes URLs using LangChain and OpenAI embeddin
 - Unstructured URL Loader
 
 ---
+
+<img width="1277" height="723" alt="Screenshot 2026-05-16 at 12 02 20 PM" src="https://github.com/user-attachments/assets/1bf698dc-5292-45a3-b475-0334865b7e2e" />
+

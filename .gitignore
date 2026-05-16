@@ -1,0 +1,16 @@
+# Environment variables
+.env
+
+# Streamlit cache
+.streamlit/
+
+# OS files
+.DS_Store
+
+# FAISS vector store (generated locally)
+faiss_store_openai/
+
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+notebooks/

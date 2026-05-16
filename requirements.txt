@@ -1,0 +1,12 @@
+streamlit
+python-dotenv
+
+langchain
+langchain-community
+
+openai
+
+faiss-cpu
+
+unstructured
+tiktoken
